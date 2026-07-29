@@ -1,5 +1,8 @@
 # AI-Driven Insider Threat Detection Under Adversarial Evasion
 
+## Live Demo : https://threat-dashboard-integrated.vercel.app/
+## GitHub Link: https://github.com/mananmarwah19/Layered-Insider-Threat-Detection-System
+
 ## Project Overview
 
 This is a complete implementation of an adversarial-aware insider threat detection system that explicitly models intelligent insiders who deliberately adapt their behavior to evade detection. Unlike traditional UEBA systems, this solution includes a **meta-detection layer** that identifies evasion behavior itself.
